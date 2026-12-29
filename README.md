@@ -22,4 +22,4 @@
     4. Si falta contexto local (plaza, producto, instancia), se dice; no se inventa.
     5. Norma, guía y criterio orientativo no son lo mismo.
 
-    Licencia MIT. No es asesoramiento jurídico.
+    Licencia Apache-2.0. No es asesoramiento jurídico.
