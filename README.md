@@ -1,4 +1,4 @@
-# Skills para abogados en España
+# Open Skills for Lawyers in Spain
 
 [![Tests](https://github.com/freadfer/skills-abogados-espana/actions/workflows/tests.yml/badge.svg)](https://github.com/freadfer/skills-abogados-espana/actions/workflows/tests.yml)
 
@@ -50,3 +50,8 @@ Antes de pegar un documento, quita los datos de clientes o usa una herramienta a
 
 Los artículos citados se contrastaron con el BOE el 30-12-2026. Si algo ha cambiado, abre un issue
 con la fuente. Licencia Apache-2.0. No es asesoramiento jurídico.
+
+## Contribuir / Contributing
+
+**Good first issues:** busca la etiqueta `good first issue`. Titular en inglés y detalle en español. Sin datos reales ni de clientes: solo ejemplos sintéticos o anonimizados.
+
